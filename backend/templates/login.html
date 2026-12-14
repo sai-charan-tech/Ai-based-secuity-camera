@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Security Login</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    height:100vh;
+    background: radial-gradient(circle at center, #0a0a0a, #000);
+    display:flex; justify-content:center; align-items:center;
+    font-family: Arial, sans-serif;
+}
+.box {
+    background: rgba(0,0,0,.88);
+    border:1px solid #ff0000aa;
+    padding:45px 40px;
+    border-radius:14px;
+    box-shadow:0 0 60px #ff000055;
+    text-align:center; width:360px;
+    animation: pulse 2.5s ease-in-out infinite alternate;
+}
+@keyframes pulse {
+    from { box-shadow:0 0 30px #ff000044; }
+    to   { box-shadow:0 0 80px #ff0000aa; }
+}
+h2 { color:#ff2222; font-size:1.5rem; margin-bottom:24px; letter-spacing:1px; }
+input {
+    display:block; width:100%; padding:12px 14px;
+    margin:10px 0; border:1px solid #333;
+    border-radius:6px; background:#111; color:#fff; font-size:1rem;
+}
+input:focus { outline:none; border-color:#ff2222; }
+button {
+    width:100%; padding:13px; margin-top:14px;
+    background:#cc0000; color:#fff; border:none;
+    border-radius:6px; font-size:1rem; font-weight:bold; cursor:pointer;
+}
+button:hover { background:#ff0000; }
+.err { color:#ffcc00; font-size:.9rem; margin-bottom:10px; }
+</style>
+</head>
+<body>
+<div class="box">
+    <h2>🔐 AI SECURITY LOGIN</h2>
+    {% if error %}<p class="err">⚠ {{ error }}</p>{% endif %}
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">LOGIN</button>
+    </form>
+</div>
+</body>
+</html>

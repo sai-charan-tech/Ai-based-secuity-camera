@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E0505"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="#1A0606"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:elevation="8dp">
+
+        <ImageButton android:id="@+id/btnBack"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@drawable/bg_icon_btn"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Back"/>
+
+        <LinearLayout
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ALERT VIDEOS" android:textColor="#FFE8E8"
+                android:textSize="18sp" android:textStyle="bold"
+                android:letterSpacing="0.15" android:fontFamily="sans-serif-condensed"/>
+            <TextView android:id="@+id/tvVideoCount"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Loading..." android:textColor="#7A5555"
+                android:textSize="11sp" android:fontFamily="monospace"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvRecBadge"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="● REC" android:textColor="#FF3C3C" android:textSize="11sp"
+            android:fontFamily="monospace" android:background="@drawable/bg_badge_red"
+            android:paddingStart="8dp" android:paddingEnd="8dp"
+            android:paddingTop="4dp" android:paddingBottom="4dp"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E02020"/>
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#160808"
+        android:paddingStart="16dp" android:paddingEnd="16dp"
+        android:paddingTop="12dp" android:paddingBottom="12dp">
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical"
+            android:background="@drawable/bg_stat_card" android:gravity="center"
+            android:padding="10dp" android:layout_marginEnd="6dp">
+            <TextView android:id="@+id/tvTotalVideos"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="0" android:textColor="#FF3C3C" android:textSize="26sp"
+                android:textStyle="bold" android:fontFamily="monospace"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="CLIPS" android:textColor="#7A5555" android:textSize="10sp"
+                android:letterSpacing="0.15" android:fontFamily="monospace"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical"
+            android:background="@drawable/bg_stat_card" android:gravity="center"
+            android:padding="10dp" android:layout_marginStart="6dp" android:layout_marginEnd="6dp">
+            <TextView android:id="@+id/tvTotalSize"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="0 MB" android:textColor="#FF3C3C" android:textSize="20sp"
+                android:textStyle="bold" android:fontFamily="monospace"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="STORAGE" android:textColor="#7A5555" android:textSize="10sp"
+                android:letterSpacing="0.15" android:fontFamily="monospace"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical"
+            android:background="@drawable/bg_stat_card" android:gravity="center"
+            android:padding="10dp" android:layout_marginStart="6dp">
+            <TextView android:id="@+id/tvLastVideo"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="--:--" android:textColor="#FF3C3C" android:textSize="20sp"
+                android:textStyle="bold" android:fontFamily="monospace"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="LATEST" android:textColor="#7A5555" android:textSize="10sp"
+                android:letterSpacing="0.15" android:fontFamily="monospace"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#3D0808"/>
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#0E0505"
+        android:paddingStart="16dp" android:paddingEnd="16dp"
+        android:paddingTop="10dp" android:paddingBottom="10dp"
+        android:gravity="center_vertical">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SORT:" android:textColor="#7A5555" android:textSize="11sp"
+            android:fontFamily="monospace" android:layout_marginEnd="8dp"/>
+
+        <Button android:id="@+id/btnSortNewest"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="wrap_content" android:layout_height="32dp"
+            android:text="NEWEST" android:textColor="#FF3C3C" android:textSize="11sp"
+            android:letterSpacing="0.1" android:background="@drawable/bg_filter_btn_active"
+            android:paddingStart="12dp" android:paddingEnd="12dp"/>
+
+        <Button android:id="@+id/btnSortOldest"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="wrap_content" android:layout_height="32dp"
+            android:text="OLDEST" android:textColor="#7A5555" android:textSize="11sp"
+            android:letterSpacing="0.1" android:background="@drawable/bg_filter_btn_inactive"
+            android:paddingStart="12dp" android:paddingEnd="12dp"
+            android:layout_marginStart="6dp"/>
+
+        <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+
+        <ImageButton android:id="@+id/btnRefresh"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_icon_btn"
+            android:src="@drawable/ic_refresh"
+            android:contentDescription="Refresh"/>
+
+        <ImageButton android:id="@+id/btnDeleteAll"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_icon_btn"
+            android:src="@drawable/ic_delete"
+            android:contentDescription="Delete All"
+            android:layout_marginStart="6dp"/>
+    </LinearLayout>
+
+    <ProgressBar android:id="@+id/progressBar"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:indeterminateTint="#E02020" android:visibility="gone"/>
+
+    <LinearLayout android:id="@+id/layoutEmpty"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="vertical"
+        android:gravity="center" android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="⚠" android:textSize="48sp" android:textColor="#3D0808"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="NO ALERT VIDEOS YET" android:textColor="#7A5555"
+            android:textSize="14sp" android:letterSpacing="0.2"
+            android:fontFamily="monospace" android:layout_marginTop="12dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Recorded clips will appear here"
+            android:textColor="#3D0808" android:textSize="12sp" android:layout_marginTop="6dp"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerVideos"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="12dp"
+        android:clipToPadding="false" android:overScrollMode="never"/>
+
+</LinearLayout>

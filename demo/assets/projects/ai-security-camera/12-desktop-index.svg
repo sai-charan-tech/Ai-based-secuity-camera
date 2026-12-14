@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Arial,sans-serif"><title>Desktop feed · illustrative interface</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#130f16" opacity="1"/>
+<text x="25" y="40" fill="#f2f7ff" font-size="14" font-weight="500" text-anchor="start">09:41</text>
+<text x="365" y="40" fill="#ff8072" font-size="13" font-weight="700" text-anchor="end">DEMO</text>
+<rect x="24" y="75" width="30" height="30" rx="8" fill="#ff8072" opacity="1"/>
+<text x="39" y="97" fill="#130f16" font-size="18" font-weight="800" text-anchor="middle">C</text>
+<text x="67" y="97" fill="#ff8072" font-size="15" font-weight="800" text-anchor="start">CAMERA</text>
+<text x="23" y="163" fill="#f5f9ff" font-size="31" font-weight="750" text-anchor="start">Desktop feed</text>
+<rect x="24" y="195" width="342" height="214" rx="20" fill="#271923" opacity="1"/>
+<rect x="43" y="213" width="304" height="178" rx="10" fill="#151420" opacity="1"/>
+<path d="M145 251L305 292L238 376Z" fill="#f27360" opacity=".24"/><path d="M97 224L156 243L147 271L88 252Z" fill="#d3deed"/>
+<circle cx="149" cy="258" r="9" fill="#ff8072"/>
+<circle cx="222" cy="296" r="12" fill="#a3a8bf"/>
+<rect x="207" y="314" width="30" height="42" rx="9" fill="#787b9b" opacity="1"/>
+<rect x="198" y="271" width="50" height="43" fill="none" stroke="#ff8072" stroke-width="2"/>
+<text x="25" y="445" fill="#ff8072" font-size="13" font-weight="700" text-anchor="start">SIMULATION</text>
+<rect x="24" y="462" width="342" height="57" rx="12" fill="#271923" opacity="1"/>
+<text x="40" y="497" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Camera</text>
+<text x="347" y="497" fill="#ff8072" font-size="16" font-weight="700" text-anchor="end">Preview</text>
+<rect x="24" y="533" width="342" height="57" rx="12" fill="#271923" opacity="1"/>
+<text x="40" y="568" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Alert interval</text>
+<text x="347" y="568" fill="#ff8072" font-size="16" font-weight="700" text-anchor="end">15 sec</text>
+<rect x="24" y="604" width="342" height="57" rx="12" fill="#271923" opacity="1"/>
+<text x="40" y="639" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Session</text>
+<text x="347" y="639" fill="#ff8072" font-size="16" font-weight="700" text-anchor="end">Local only</text>
+<rect x="24" y="738" width="342" height="56" rx="14" fill="#ff8072" opacity="1"/>
+<text x="195" y="773" fill="#130f16" font-size="19" font-weight="750" text-anchor="middle">View events</text>
+<rect x="136" y="824" width="118" height="5" rx="3" fill="#91a1b7" opacity="1"/>
+</svg>

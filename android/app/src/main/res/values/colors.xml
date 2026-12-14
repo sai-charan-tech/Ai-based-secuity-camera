@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#FF121212</color>
+    <color name="card_bg">#FF1E1E1E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Accents -->
+    <color name="red_core">#E02020</color>
+    <color name="red_hot">#FF3C3C</color>
+    <color name="red_dim">#7A1010</color>
+    <color name="red_deep">#3D0808</color>
+    <color name="red_void">#1A0404</color>
+
+    <color name="surface_bg">#0E0505</color>
+    <color name="surface2">#160808</color>
+    <color name="surface3">#1F0B0B</color>
+
+    <color name="text_bright">#FFE8E8</color>
+    <color name="text_mid">#C09090</color>
+    <!-- FIX: Only one definition of text_dim (original had it twice — compile error) -->
+    <color name="text_dim">#7A5555</color>
+
+    <color name="red_primary">#FFE53935</color>
+    <color name="green_ok">#FF43A047</color>
+    <color name="blue_accent">#FF1E88E5</color>
+    <color name="yellow_warn">#FFFFC107</color>
+
+</resources>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" font-family="Arial,Helvetica,sans-serif">
+<title>AI Security Camera workflow</title>
+<defs><linearGradient id="night" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#0b1120"/><stop offset="1" stop-color="#192339"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#ff957c" opacity=".20"/></pattern></defs>
+<rect width="1200" height="332" fill="url(#night)" rx="18"/>
+<rect x="793" width="407" height="332" rx="18" fill="url(#grid)"/>
+<text x="52" y="53" font-size="15" font-weight="700" letter-spacing="2.5" fill="#ff957c">J. SAI CHARAN TEJA     /     PROJECT WALKTHROUGH</text>
+<text x="52" y="121" font-size="56" font-weight="700" letter-spacing="-1.7" fill="#f4f8ff">AI Security Camera</text>
+<text x="54" y="159" font-size="19" font-weight="500" letter-spacing="0" fill="#c1cde4">Android  /  CameraX  /  ML Kit  /  Flask  /  OpenCV</text>
+<path d="M71 217 H312" stroke="#ff957c" stroke-opacity=".34" stroke-width="1.7"/><circle cx="59" cy="217" r="5" fill="#ff957c"/>
+<text x="54" y="257" font-size="23" font-weight="700" letter-spacing="-0.35" fill="#ffffff">Android capture</text>
+<text x="54" y="289" font-size="17" font-weight="500" letter-spacing="0" fill="#b7c7dc">Visible service</text>
+<path d="M355 217 H596" stroke="#ff957c" stroke-opacity=".34" stroke-width="1.7"/><circle cx="343" cy="217" r="5" fill="#ff957c"/>
+<text x="338" y="257" font-size="23" font-weight="700" letter-spacing="-0.35" fill="#ffffff">Preview</text>
+<text x="338" y="289" font-size="17" font-weight="500" letter-spacing="0" fill="#b7c7dc">Local MJPEG feed</text>
+<path d="M639 217 H880" stroke="#ff957c" stroke-opacity=".34" stroke-width="1.7"/><circle cx="627" cy="217" r="5" fill="#ff957c"/>
+<text x="622" y="257" font-size="23" font-weight="700" letter-spacing="-0.35" fill="#ffffff">Event review</text>
+<text x="622" y="289" font-size="17" font-weight="500" letter-spacing="0" fill="#b7c7dc">Separate request</text>
+<path d="M923 217 H1164" stroke="#ff957c" stroke-opacity=".34" stroke-width="1.7"/><circle cx="911" cy="217" r="5" fill="#ff957c"/>
+<text x="906" y="257" font-size="23" font-weight="700" letter-spacing="-0.35" fill="#ffffff">Alert window</text>
+<text x="906" y="289" font-size="17" font-weight="500" letter-spacing="0" fill="#b7c7dc">15-second interval</text>
+</svg>

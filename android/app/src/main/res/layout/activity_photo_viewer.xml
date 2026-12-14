@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E0505"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#1A0606"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:elevation="8dp">
+
+        <!-- NO android:tint -->
+        <ImageButton android:id="@+id/btnClose"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@drawable/bg_icon_btn"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Close"/>
+
+        <TextView android:id="@+id/tvTimestamp"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="12dp"
+            android:text="--" android:textColor="#FFE8E8"
+            android:textSize="13sp" android:fontFamily="monospace"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="UNKNOWN" android:textColor="#FF3C3C"
+            android:textSize="10sp" android:fontFamily="monospace"
+            android:background="@drawable/bg_unknown_badge"
+            android:paddingStart="8dp" android:paddingEnd="8dp"
+            android:paddingTop="4dp" android:paddingBottom="4dp"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E02020"/>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#0E0505">
+
+        <ImageView android:id="@+id/imgFull"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:contentDescription="Alert photo fullscreen"/>
+
+        <ProgressBar android:id="@+id/progressBar"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="#E02020"/>
+    </FrameLayout>
+
+</LinearLayout>

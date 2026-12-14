@@ -57,3 +57,4 @@ alerts/
 recordings/
 photos/
 private/
+!backend/schema.sql

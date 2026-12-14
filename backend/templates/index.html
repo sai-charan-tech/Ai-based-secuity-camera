@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Security Live Feed</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#0a0a0a; color:#fff; font-family:Arial,sans-serif; text-align:center; }
+header { padding:20px; background:#111; border-bottom:2px solid #cc0000; }
+header h1 { color:#ff2222; font-size:1.8rem; letter-spacing:2px; }
+.feed-wrap { margin:30px auto; max-width:960px; }
+img#feed {
+    width:100%; border:3px solid #cc0000;
+    border-radius:10px; box-shadow:0 0 30px #cc000088;
+}
+.status { color:#888; margin:12px 0; font-size:.9rem; }
+.btn-logout {
+    display:inline-block; margin-top:20px; padding:10px 30px;
+    background:#cc0000; color:#fff; border:none; border-radius:6px;
+    font-weight:bold; cursor:pointer; text-decoration:none; font-size:1rem;
+}
+.btn-logout:hover { background:#ff0000; }
+</style>
+</head>
+<body>
+<header><h1>🔴 AI SECURITY — LIVE CAMERA</h1></header>
+<div class="feed-wrap">
+    <img id="feed" src="{{ url_for('video_feed') }}" alt="Live Feed">
+    <p class="status">Live feed active • Face detection running</p>
+    <a class="btn-logout" href="/logout">Logout</a>
+</div>
+</body>
+</html>

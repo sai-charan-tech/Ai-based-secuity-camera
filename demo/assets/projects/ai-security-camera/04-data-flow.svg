@@ -1,0 +1,123 @@
+<svg width="496pt" height="339pt"
+ viewBox="0.00 0.00 496.22 338.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 311.36)">
+<title>AI Security Camera · Data flow</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-311.36 468.86,-311.36 468.86,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="220.75" y="-267.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Data flow</text>
+<text text-anchor="middle" x="220.75" y="-249.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M193,-240C193,-240 110,-240 110,-240 104,-240 98,-234 98,-228 98,-228 98,-216 98,-216 98,-210 104,-204 110,-204 110,-204 193,-204 193,-204 199,-204 205,-210 205,-216 205,-216 205,-228 205,-228 205,-234 199,-240 193,-240"/>
+<text text-anchor="middle" x="151.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Phone JPEG</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M283,-172C283,-172 170,-172 170,-172 164,-172 158,-166 158,-160 158,-160 158,-148 158,-148 158,-142 164,-136 170,-136 170,-136 283,-136 283,-136 289,-136 295,-142 295,-148 295,-148 295,-160 295,-160 295,-166 289,-172 283,-172"/>
+<text text-anchor="middle" x="226.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Frame endpoint</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M171.21,-203.66C180.51,-195.47 191.71,-185.62 201.59,-176.92"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="203.29,-178.69 206.93,-172.22 200.05,-175.01 203.29,-178.69"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M128,-172C128,-172 25,-172 25,-172 19,-172 13,-166 13,-160 13,-160 13,-148 13,-148 13,-142 19,-136 25,-136 25,-136 128,-136 128,-136 134,-136 140,-142 140,-148 140,-148 140,-160 140,-160 140,-166 134,-172 128,-172"/>
+<text text-anchor="middle" x="76.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Alert endpoint</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n0&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M131.79,-203.66C122.49,-195.47 111.29,-185.62 101.41,-176.92"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="102.95,-175.01 96.07,-172.22 99.71,-178.69 102.95,-175.01"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M272,-104C272,-104 191,-104 191,-104 185,-104 179,-98 179,-92 179,-92 179,-80 179,-80 179,-74 185,-68 191,-68 191,-68 272,-68 272,-68 278,-68 284,-74 284,-80 284,-80 284,-92 284,-92 284,-98 278,-104 272,-104"/>
+<text text-anchor="middle" x="231.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Ring buffer</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M227.81,-135.66C228.37,-128.29 229.03,-119.57 229.64,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="232.09,-111.62 230.18,-104.45 227.21,-111.25 232.09,-111.62"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M279.5,-36C279.5,-36 183.5,-36 183.5,-36 177.5,-36 171.5,-30 171.5,-24 171.5,-24 171.5,-12 171.5,-12 171.5,-6 177.5,0 183.5,0 183.5,0 279.5,0 279.5,0 285.5,0 291.5,-6 291.5,-12 291.5,-12 291.5,-24 291.5,-24 291.5,-30 285.5,-36 279.5,-36"/>
+<text text-anchor="middle" x="231.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Browser feed</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M231.5,-67.66C231.5,-60.29 231.5,-51.57 231.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="233.95,-43.45 231.5,-36.45 229.05,-43.45 233.95,-43.45"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M404,-36C404,-36 327,-36 327,-36 321,-36 315,-30 315,-24 315,-24 315,-12 315,-12 315,-6 321,0 327,0 327,0 404,0 404,0 410,0 416,-6 416,-12 416,-12 416,-24 416,-24 416,-30 410,-36 404,-36"/>
+<text text-anchor="middle" x="365.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Saved clip</text>
+</g>
+<!-- n2&#45;&gt;n7 -->
+<g id="edge7" class="edge">
+<title>n2&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M266.36,-67.83C284.04,-59.12 305.63,-48.49 324.15,-39.37"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="325.62,-41.37 330.82,-36.08 323.46,-36.98 325.62,-41.37"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M141,-104C141,-104 12,-104 12,-104 6,-104 0,-98 0,-92 0,-92 0,-80 0,-80 0,-74 6,-68 12,-68 12,-68 141,-68 141,-68 147,-68 153,-74 153,-80 153,-80 153,-92 153,-92 153,-98 147,-104 141,-104"/>
+<text text-anchor="middle" x="76.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Recognition result</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M76.5,-135.66C76.5,-128.29 76.5,-119.57 76.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="78.95,-111.45 76.5,-104.45 74.05,-111.45 78.95,-111.45"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M130.5,-36C130.5,-36 22.5,-36 22.5,-36 16.5,-36 10.5,-30 10.5,-24 10.5,-24 10.5,-12 10.5,-12 10.5,-6 16.5,0 22.5,0 22.5,0 130.5,0 130.5,0 136.5,0 142.5,-6 142.5,-12 142.5,-12 142.5,-24 142.5,-24 142.5,-30 136.5,-36 130.5,-36"/>
+<text text-anchor="middle" x="76.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Phone callback</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M76.5,-67.66C76.5,-60.29 76.5,-51.57 76.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="78.95,-43.45 76.5,-36.45 74.05,-43.45 78.95,-43.45"/>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M429.5,-172C429.5,-172 325.5,-172 325.5,-172 319.5,-172 313.5,-166 313.5,-160 313.5,-160 313.5,-148 313.5,-148 313.5,-142 319.5,-136 325.5,-136 325.5,-136 429.5,-136 429.5,-136 435.5,-136 441.5,-142 441.5,-148 441.5,-148 441.5,-160 441.5,-160 441.5,-166 435.5,-172 429.5,-172"/>
+<text text-anchor="middle" x="377.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Local recorder</text>
+</g>
+<!-- n9 -->
+<g id="node10" class="node">
+<title>n9</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M419,-104C419,-104 324,-104 324,-104 318,-104 312,-98 312,-92 312,-92 312,-80 312,-80 312,-74 318,-68 324,-68 324,-68 419,-68 419,-68 425,-68 431,-74 431,-80 431,-80 431,-92 431,-92 431,-98 425,-104 419,-104"/>
+<text text-anchor="middle" x="371.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Video upload</text>
+</g>
+<!-- n8&#45;&gt;n9 -->
+<g id="edge8" class="edge">
+<title>n8&#45;&gt;n9</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M375.92,-135.66C375.25,-128.29 374.46,-119.57 373.73,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="376.16,-111.2 373.09,-104.45 371.28,-111.65 376.16,-111.2"/>
+</g>
+<!-- n9&#45;&gt;n7 -->
+<g id="edge9" class="edge">
+<title>n9&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M369.92,-67.66C369.25,-60.29 368.46,-51.57 367.73,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="370.16,-43.2 367.09,-36.45 365.28,-43.65 370.16,-43.2"/>
+</g>
+</g>
+</svg>

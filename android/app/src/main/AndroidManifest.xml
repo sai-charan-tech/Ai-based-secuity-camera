@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.aibasedsecuritycamera">
+
+    <!-- ───────────── PERMISSIONS ───────────── -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Foreground Service (Android 9+) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <!-- Camera foreground service (Android 14+) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+
+    <!-- Notifications (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Storage (Legacy support only) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+
+    <!-- ───────────── FEATURES ───────────── -->
+    <uses-feature android:name="android.hardware.camera" android:required="true" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+
+    <!-- ───────────── APPLICATION ───────────── -->
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="AI Security Camera"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AIBasedSecurityCamera"
+        android:usesCleartextTraffic="false" android:networkSecurityConfig="@xml/network_security_config">
+
+        <!-- ───────────── LOGIN (Launcher) ───────────── -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ───────────── MAIN SCREENS ───────────── -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CaptureSamplesActivity"
+            android:exported="false" />
+
+        <!-- ───────────── CAMERA ACTIVITY (FIXED) ───────────── -->
+        <activity
+            android:name=".CameraActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" />
+
+        <!-- ───────────── ALERT SCREENS ───────────── -->
+        <activity
+            android:name=".AlertPhotosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AlertVideosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PhotoViewerActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ───────────── VIDEO PLAYER (FIXED) ───────────── -->
+        <activity
+            android:name=".VideoPlayerActivity"
+            android:exported="false"
+            android:screenOrientation="fullUser"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" />
+
+        <!-- ───────────── FOREGROUND SERVICE (FIXED) ───────────── -->
+        <service
+            android:name=".SecurityService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="camera" />
+
+    </application>
+
+</manifest>

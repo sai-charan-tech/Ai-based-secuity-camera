@@ -1,0 +1,31 @@
+
+:root{--display:"Segoe UI",system-ui,Arial,sans-serif;--bg:#090d1b;--cyan:#69ede1}
+.brand,.hero h1,.work-section h2,.case-copy h3,.section-head h2,.case-hero h1{font-family:var(--display)}
+.site-header{background:#0a0c1df2;border-color:#b7a9ff22}
+.brand{font-size:1.26rem;letter-spacing:-.055em}
+.landing .hero h1{font-size:clamp(3.8rem,6.45vw,6.4rem);font-weight:780;letter-spacing:-.07em;line-height:1.045;text-shadow:0 3px #46397b,0 7px #211d44,0 18px 34px #0007}
+.landing .hero h1 span{filter:drop-shadow(0 4px 0 #24496b);text-shadow:none}
+.landing .hero,.landing .hero[data-scene="live"]{background:radial-gradient(ellipse at 78% 48%,#11304a,transparent 42%),linear-gradient(112deg,#100f2b,#0f1230 50%,#0a0c1e)}
+.landing .hero-copy .button,.case-actions .card-link,.walk-links .button{border-radius:50px}
+.landing .hero-copy .button.primary{padding-right:1rem}
+.landing .proof-band{background:linear-gradient(115deg,#101329,#181636 65%,#0a1b2f);border-color:#332e54}
+.landing #work{padding-top:clamp(3rem,5vw,4.3rem)}
+.landing{background:radial-gradient(90% 37% at 18% 31%,#1e1740,transparent 68%),var(--bg)}
+.work-section .section-head h2{letter-spacing:-.06em}
+.project-card.edition-attendance{background:linear-gradient(108deg,#251a51,#231951 45%,#181843);border-color:#51437a}
+.edition-attendance .back-art,.edition-support .back-art{object-position:center;transform:scale(1.26)}
+.edition-attendance .poster{background:radial-gradient(ellipse at 52% 70%,#256367,#261d5a)}
+.edition-attendance .poster .back-art{opacity:.51}
+.edition-attendance .device{box-shadow:0 12px 35px #030315bb,0 0 30px #9280ff40}
+.edition-attendance .case-copy h3{font-weight:720;letter-spacing:-.055em;text-shadow:0 3px 0 #503d98}
+.edition-attendance .case-copy p{color:#cecbe4}
+.project-card.edition-support{background:linear-gradient(140deg,#161735,#1b1735)}
+.project-card.edition-nirman{background:linear-gradient(140deg,#0d2339,#0e1a2b)}
+.project-card.edition-camera{background:linear-gradient(140deg,#29141e,#19131f)}
+.landing .case-actions .card-link{white-space:nowrap}
+.landing .case-actions a{font-size:.89rem}
+.landing .case-copy .tags li{background:#11112963}
+.landing .main-case .case-copy h3{font-size:clamp(1.35rem,1.9vw,1.75rem)}
+@media(max-width:860px){.landing .hero h1{font-size:clamp(3.2rem,7.3vw,4.4rem)}.landing .hero-copy{max-width:59%}}
+@media(max-width:720px){.landing .hero-copy{max-width:100%}.landing .hero h1{font-size:clamp(2.84rem,11.3vw,4.3rem)}.landing .hero-copy .button{padding-inline:.72rem}.landing .hero-copy .watch-intro.button{padding-left:.38rem}}
+@media(min-width:721px){.landing .lab-stage{bottom:4.95rem}}

@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FILE: app/src/main/res/layout/activity_register.xml
+     Fields match DB columns exactly:
+       name, dob, phone, email
+     owner_id / sample_status / registered_time are auto-managed by DB/server
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0F"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="32dp">
+
+        <!-- Glowing top bar -->
+        <View
+            android:id="@+id/topGlow"
+            android:layout_width="0dp"
+            android:layout_height="3dp"
+            android:background="@drawable/gradient_red_glow"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="OWNER REGISTRATION"
+            android:textColor="#FF2222"
+            android:textSize="20sp"
+            android:letterSpacing="0.15"
+            android:fontFamily="sans-serif-medium"
+            android:textAlignment="center"
+            android:paddingTop="24dp"
+            android:paddingBottom="4dp"
+            app:layout_constraintTop_toBottomOf="@id/topGlow"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Add a new face to the security system"
+            android:textColor="#666666"
+            android:textSize="12sp"
+            android:textAlignment="center"
+            android:paddingBottom="20dp"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- ════════════════════════════════════════════
+             PHASE 1 — REGISTRATION FORM
+             Fields: name · dob · phone · email
+             (matches DB columns exactly)
+             ════════════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/formCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            app:cardBackgroundColor="#12121A"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="24dp"
+            app:layout_constraintTop_toBottomOf="@id/tvSubtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- ── name ───────────────────────────────────── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FULL NAME"
+                    android:textColor="#CC0000"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.2"
+                    android:fontFamily="monospace"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/etName"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:hint="Enter full name"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#444444"
+                    android:textSize="15sp"
+                    android:background="@drawable/input_bg_dark"
+                    android:paddingHorizontal="16dp"
+                    android:inputType="textPersonName"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- ── dob (DATE — tap to open calendar) ─────── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DATE OF BIRTH (OPTIONAL)"
+                    android:textColor="#666666"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.2"
+                    android:fontFamily="monospace"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/etDob"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:hint="Tap to select date"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#444444"
+                    android:textSize="15sp"
+                    android:background="@drawable/input_bg_dark"
+                    android:paddingHorizontal="16dp"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:cursorVisible="false"
+                    android:inputType="none"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- ── phone ──────────────────────────────────── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="PHONE NUMBER"
+                    android:textColor="#CC0000"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.2"
+                    android:fontFamily="monospace"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/etPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:hint="+91 XXXXX XXXXX"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#444444"
+                    android:textSize="15sp"
+                    android:background="@drawable/input_bg_dark"
+                    android:paddingHorizontal="16dp"
+                    android:inputType="phone"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- ── email ──────────────────────────────────── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EMAIL ADDRESS"
+                    android:textColor="#CC0000"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.2"
+                    android:fontFamily="monospace"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:hint="demo@example.invalid"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#444444"
+                    android:textSize="15sp"
+                    android:background="@drawable/input_bg_dark"
+                    android:paddingHorizontal="16dp"
+                    android:inputType="textEmailAddress"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Error text -->
+                <TextView
+                    android:id="@+id/tvError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FF6B6B"
+                    android:textSize="12sp"
+                    android:paddingVertical="6dp"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ════════════════════════════════════════════
+             PHASE 2 — FACE CAPTURE CARD
+             ════════════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/captureCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="#0E0E18"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="24dp"
+            app:layout_constraintTop_toBottomOf="@id/tvSubtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <androidx.camera.view.PreviewView
+                    android:id="@+id/previewCapture"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:background="#000000"
+                    app:implementationMode="performance"
+                    app:scaleType="fillCenter" />
+
+                <ProgressBar
+                    android:id="@+id/progressCapture"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:layout_marginTop="16dp"
+                    android:progressTint="#CC0000"
+                    android:progressBackgroundTint="#2A0000"
+                    android:max="300"
+                    android:progress="0" />
+
+                <TextView
+                    android:id="@+id/tvCaptureCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0 / 300"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:fontFamily="monospace"
+                    android:textAlignment="center"
+                    android:paddingTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tvCaptureStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="#AAAAAA"
+                    android:textSize="12sp"
+                    android:textAlignment="center"
+                    android:paddingTop="6dp"
+                    android:paddingBottom="8dp" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Barrier sits below whichever card is visible -->
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/cardBarrier"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:barrierDirection="bottom"
+            app:constraint_referenced_ids="formCard,captureCard" />
+
+        <!-- Spinner while POST is in flight -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/cardBarrier"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- REGISTER / FINISH button -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="16dp"
+            android:text="REGISTER →"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:letterSpacing="0.1"
+            android:fontFamily="sans-serif-medium"
+            android:backgroundTint="#CC0000"
+            app:layout_constraintTop_toBottomOf="@id/progressBar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- CAPTURE SAMPLES button -->
+        <Button
+            android:id="@+id/btnCaptureSamples"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="10dp"
+            android:text="CAPTURE SAMPLES"
+            android:textColor="#FF4444"
+            android:textSize="14sp"
+            android:letterSpacing="0.05"
+            android:fontFamily="sans-serif-medium"
+            android:backgroundTint="#1A0000"
+            app:layout_constraintTop_toBottomOf="@id/btnRegister"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tvCaptureSamplesHint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Skip registration — uses existing phone number record"
+            android:textColor="#555555"
+            android:textSize="11sp"
+            android:textAlignment="center"
+            android:paddingTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/btnCaptureSamples"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- BACK button -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="10dp"
+            android:text="← BACK"
+            android:textColor="#888888"
+            android:backgroundTint="#1A1A1A"
+            app:layout_constraintTop_toBottomOf="@id/tvCaptureSamplesHint"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
